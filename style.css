@@ -1747,8 +1747,26 @@ img {
         gap: 3rem;
     }
 
+    .fleet-section {
+        min-height: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2rem;
+        padding: 5rem var(--page-gutter) 2rem;
+    }
+
+    .fleet-content {
+        width: 100%;
+        max-width: 38rem;
+    }
+
     .fleet-bus {
-        width: 60%;
+        position: relative;
+        right: auto;
+        bottom: auto;
+        align-self: center;
+        width: min(100%, 54rem);
+        margin-inline: auto;
     }
 }
 
@@ -1931,23 +1949,6 @@ img {
         margin-bottom: 1.25rem;
     }
 
-    .fleet-section {
-        min-height: 42rem;
-        align-items: flex-start;
-        padding-top: 5rem;
-    }
-
-    .fleet-content {
-        width: 100%;
-        max-width: 38rem;
-    }
-
-    .fleet-bus {
-        right: -2%;
-        bottom: 4%;
-        width: 100%;
-    }
-
     .contact-section {
         padding-block: 6rem;
     }
@@ -2074,13 +2075,12 @@ img {
     }
 
     .fleet-section {
-        min-height: 37rem;
+        gap: 1.5rem;
         padding-top: 4.5rem;
     }
 
-    .fleet-bus {
-        bottom: 5%;
-        width: 110%;
+    .fleet-bus img {
+        border-radius: var(--radius-sm);
     }
 
     .contact-section {
